@@ -1,0 +1,201 @@
+My Emulators 2.0 FAQ
+
+
+Q: Why won't ___ emulator work? (Project 64, ePSXe...)
+
+Q: Which emulators are the best?
+
+Q: Where can I find system thumbnails?
+
+Q: Where can I find thumbnails for games?
+
+Q: Where can I find the most recent version of the 
+   My Emulators plugin?
+
+Q: My system thumbnails won't show up
+
+Q: My thumbnails for games won't show up
+
+Q: How can I exit every emulator with the same key press?
+
+Q: How do I select more than one file type to search for
+   in the "Filter for showing files"?
+
+Q: How do I get the plugin to scan subfolders or multiple
+   locations for games?
+
+Q: Can I categorise games into subfolders or browse by
+   letter or search for games within MediaPortal?
+
+Q: Can you add support for the ___ skin?
+
+Q: How do I add descriptions, ratings or genres or change
+   the name of games?
+
+Q: I have a question not answered here
+
+
+
+
+---------------------------------------------------------
+
+Q: Why won't ___ emulator work? (Project 64, ePSXe...)
+
+A: Here are some common settings
+
+   Project 64:
+   Uncheck the option "Use quotes in paths".
+
+   ePSXe:
+   The Path to emulator has to be include these switches 
+   at the end (including a space before and after)
+    -nogui -loadbin 
+   So it would look like this:
+   "C:\Program Files\ePSXe\ePSXe.exe -nogui -loadbin " 
+   (minus the quotes).
+
+   PC Games:
+   Check the option "Execute without arguments".
+
+   Other:
+   To pass argments to the emulator, just add them in the
+   Path to Emulator field, ie C:\n64.exe -switch1.
+
+   To have switches after the executable, add the widcard
+   %ROM% where the path is to be inserted, ie
+   C:\n64.exe -switch1 %ROM% -switch2.
+
+   When a game is launched from the list, the wildcard
+   will be replaced by the correct game file. If no %ROM%
+   is defined, the path to the game file will be inserted
+   at the end.
+
+   You can also set .bat files as emulators if that helps.
+
+
+
+Q: Which emulators are the best?
+
+A: The highest rated ones on http://www.emulator-zone.com/
+
+
+
+Q: Where can I find system thumbnails?
+
+A: http://forum.team-mediaportal.com/attachments/my-emulators-247/2448d1168379310-my-emulators-emulator_icons.rar
+
+
+
+Q: Where can I find thumbnails for games?
+
+A: http://localarcade.com/screenshotarchive/
+
+
+
+Q: Where can I find the most recent version of the 
+   My Emulators plugin?
+
+A: https://mp-plugins.svn.sourceforge.net/svnroot/mp-plugins/trunk/plugins/MyEmulators/
+
+
+
+Q: My system thumbnails won't show up
+
+A: Make sure the images are in the
+   thumbs\myEmulators\emulators folder in the MediaPortal
+   folder. The image should be named exactly the same
+   as the name of the emulator in MediaPortal.
+
+   Supported file types are gif, jpg and png.
+
+
+
+Q: My thumbnails for games won't show up
+
+A: To show images of specific games, create a subfolder
+   in thumbs\myEmulators\games in the MediaPortal folder
+   named as the emulator and name the image exactly
+   the same as the game name in MediaPortal.
+
+   Supported file types are gif, jpg and png.
+
+
+Q: How can I exit every emulator with the same key press?
+
+A: Alt+F4 is the currently recommended way although it does
+   not work in every situation. (ePSXe wont save...)
+
+   This site has a list of emulators that have been modified
+   to be closed with the same key press (esc):
+
+   http://localarcade.com/screenshotarchive/downloads_emus.htm
+
+
+
+Q: How do I select more than one file type to search for
+   in the "Filter for showing files"?
+
+A: Separate with ; Eg: *.nes;*.rom
+
+
+
+Q: How do I get the plugin to scan subfolders or multiple
+   locations for games?
+
+A: This is not possible at the moment.
+   (You may be able to manually add games into the database
+   by modifying the myEmulators.db3 file but I haven't tried
+   that yet.)
+
+   You could add a request here:
+   http://forum.team-mediaportal.com/my-emulators-247/my-emulators-12771/
+
+
+
+Q: Can I categorise games into subfolders or browse by
+   letter or search for games within MediaPortal?
+
+A: Not at the moment.
+
+   You could add a request here:
+   http://forum.team-mediaportal.com/my-emulators-247/my-emulators-12771/
+
+
+
+Q: Can you add support for the ___ skin?
+
+A: You could try asking the creator of that skin or in its
+   thread on the Mediaportal forums.
+
+   http://forum.team-mediaportal.com/skins-50/
+
+   Also, if you have made/modified an xml file to work with
+   a skin please post it in the My Emulators skin thread:
+
+   http://forum.team-mediaportal.com/my-emulators-247/post-skin-files-here-42074/
+
+   Currently supported skins:
+   BlueTwo
+   BlueTwo wide
+   Project Mayhem 3
+
+
+
+Q: How do I add descriptions, ratings or genres or change
+   the name of games?
+
+A: In the My Emulators configuration on the ROM Database tab
+
+
+
+Q: I have a question not answered here
+
+A: Check the readme and search through this thread:
+   http://forum.team-mediaportal.com/my-emulators-247/my-emulators-12771/
+
+   If its not in there then make a new post. The author
+   (Chreekar) checks that thread regularly.
+
+
+---------------------------------------------------------
+Created by gamingexpert, modified by Chreekar
