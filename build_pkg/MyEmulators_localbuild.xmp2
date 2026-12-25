@@ -7,7 +7,7 @@
         <ParentGroup />
         <DisplayName>Default</DisplayName>
         <DefaulChecked>true</DefaulChecked>
-        <Description>MyEmulators plugin and Titan skin file</Description>
+        <Description>MyEmulators plugin</Description>
         <Files>
           <Items>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
@@ -16,13 +16,6 @@
               <LocalFileName>myEmulators.dll</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{507a4fcd-f23d-45b3-84b2-cdd5b58ffc83}-myEmulators.dll</ZipFileName>
               <DestinationFilename>%Plugins%\Windows\myEmulators.dll</DestinationFilename>
-            </FileItem>
-            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-              <Param1 />
-              <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>myEmulators.xml</LocalFileName>
-              <ZipFileName>Installer{CopyFile}\{23a8f5f9-94f6-47dc-92a1-4cec09a225a0}-myEmulators.xml</ZipFileName>
-              <DestinationFilename>%Skin%\Titan\myEmulators.xml</DestinationFilename>
             </FileItem>
           </Items>
         </Files>
@@ -231,7 +224,7 @@ ajs</Value>
       <Revision>0</Revision>
     </Version>
     <ExtensionDescription>Emulator launcher plugin for MediaPortal.</ExtensionDescription>
-    <VersionDescription>MediaPortal 1.39 port (AnyCPU, Titan skin).</VersionDescription>
+    <VersionDescription>MediaPortal 1.39 port (AnyCPU).</VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation />
     <ReleaseDate>2026-12-16T03:24:36.3407945+01:00</ReleaseDate>
@@ -278,13 +271,6 @@ ajs</Value>
         <LocalFileName>myEmulators.dll</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{507a4fcd-f23d-45b3-84b2-cdd5b58ffc83}-myEmulators.dll</ZipFileName>
         <DestinationFilename>%Plugins%\Windows\myEmulators.dll</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>myEmulators.xml</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{23a8f5f9-94f6-47dc-92a1-4cec09a225a0}-myEmulators.xml</ZipFileName>
-        <DestinationFilename>%Skin%\Titan\myEmulators.xml</DestinationFilename>
       </FileItem>
     </Items>
   </UniqueFileList>

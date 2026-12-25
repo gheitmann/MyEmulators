@@ -1,0 +1,22 @@
+{
+  "name": "MyEmulators",
+  "id": "560d3c5f-7360-4cf3-9a74-dc35976f461c",
+  "version": [
+    0,
+    2,
+    1,
+    0
+  ],
+  "author": "MediaPortal community",
+  "homepage": "",
+  "forum_page": "",
+  "description": "Emulator launcher plugin for MediaPortal.",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/myEmulators.dll",
+      "dest": "%Plugins%\\Windows\\myEmulators.dll",
+      "update": "OverwriteIfOlder"
+    }
+  ]
+}

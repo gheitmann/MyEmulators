@@ -7,7 +7,7 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/MyEmulators.mpe1` - install it from MediaPortal Configuration via
+Ready-made package: `dist/MyEmulators-0.2.1.0.mpe1` - install it from MediaPortal Configuration via
 *Extensions -> File -> Install package*.
 
 ## Building
@@ -28,5 +28,12 @@ msbuild myEmulators/myEmulators.csproj /t:Rebuild /p:Configuration=Release /p:Pl
 * guarded the missing-configuration OK dialog when window 2002 is unavailable
 * window 50910 opens and renders the My Emulators layout in the MediaPortal 1.39 Titan test client
 * package passes release preflight and portable client smoke test
+
+## Skins
+
+The package ships only the plugin payload (`%Plugins%\Windows\myEmulators.dll`) and
+no `%Skin%` files. The maintained MediaPortal 1.39 skins carry this plugin's window
+layout and media; the Titan `myEmulators.xml` layout formerly bundled here is owned
+by the Titan skin.
 
 Origin and licence: see `NOTICE.md`.
